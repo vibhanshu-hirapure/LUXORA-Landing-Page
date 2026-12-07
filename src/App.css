@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #dfe5ff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background-color: white;
+  margin: 40px 5%;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}

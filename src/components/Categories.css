@@ -1,0 +1,53 @@
+.categories {
+  position: relative;
+  margin-top: -28px;
+  margin-left: 7%;
+  z-index: 2;
+}
+
+.category-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.category-btn {
+  background: white;
+  color: #888;
+  border: 1px solid #dddddd;
+
+  padding: 17px 22px;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  border-radius: 35px;
+
+  margin-right: -5px;
+
+  transition: 0.3s;
+}
+
+.category-btn:hover {
+  color: #f58200;
+  border-color: #f58200;
+}
+
+.category-btn.active {
+  color: #f58200;
+  border-color: #f58200;
+  background: #fffaf4;
+}
+
+@media (max-width: 600px) {
+
+  .categories {
+    margin-left: 4%;
+    margin-top: -20px;
+  }
+
+  .category-btn {
+    padding: 12px 13px;
+    font-size: 11px;
+  }
+
+}

@@ -1,0 +1,74 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+  background-color: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #f58200;
+  font-family: Georgia, serif;
+}
+
+.nav-links {
+  display: flex;
+  gap: 45px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f58200;
+}
+
+/* .contact-btn {
+  background-color: #ff8500;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background-color: #e87500;
+} */
+
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ff8500;
+  color: #ffffff !important;
+
+  text-decoration: none !important;
+
+  padding: 15px 32px;
+  border-radius: 50px;
+
+  font-size: 17px;
+  font-weight: 500;
+
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #ff8500;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
