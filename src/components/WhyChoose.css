@@ -1,0 +1,164 @@
+/* Why Choose Section */
+
+.why-section {
+  padding: 100px 8%;
+  background: #faf9f6;
+}
+
+/* Heading */
+
+.why-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.why-heading span {
+  color: #b18b55;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.why-heading h2 {
+  font-size: 38px;
+  color: #222;
+  margin: 15px 0;
+}
+
+.why-heading h2 strong {
+  color: #b18b55;
+}
+
+.why-heading p {
+  max-width: 570px;
+  margin: auto;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Feature Cards */
+
+.why-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.why-card {
+  background: #fff;
+  padding: 40px 25px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #eee5d9;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  border-color: #b18b55;
+}
+
+/* Icons */
+
+.why-icon {
+  width: 75px;
+  height: 75px;
+  background: #f8f2e9;
+  color: #b18b55;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  border-radius: 50%;
+  margin: 0 auto 25px;
+  transition: all 0.4s ease;
+}
+
+.why-card:hover .why-icon {
+  background: #b18b55;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+/* Card Content */
+
+.why-card h3 {
+  font-size: 19px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Bottom Line */
+
+.why-card-line {
+  width: 40px;
+  height: 3px;
+  background: #b18b55;
+  margin: 22px auto 0;
+  transition: width 0.3s ease;
+}
+
+.why-card:hover .why-card-line {
+  width: 80px;
+}
+
+/* Bottom Content */
+
+.why-bottom {
+  margin-top: 65px;
+  text-align: center;
+  padding: 40px 20px;
+  background: #222;
+  border-radius: 12px;
+}
+
+.why-bottom h3 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.why-bottom p {
+  color: #c5c5c5;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .why-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .why-section {
+    padding: 70px 5%;
+  }
+
+  .why-heading h2 {
+    font-size: 28px;
+  }
+
+  .why-container {
+    grid-template-columns: 1fr;
+  }
+
+  .why-card {
+    padding: 35px 25px;
+  }
+
+  .why-bottom h3 {
+    font-size: 20px;
+  }
+}
