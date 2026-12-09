@@ -1,10 +1,16 @@
+/* Navbar */
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 25px 70px;
   background-color: white;
+  position: relative;
+  z-index: 1000;
 }
+
+/* Logo */
 
 .logo {
   font-size: 25px;
@@ -13,10 +19,20 @@
   font-family: Georgia, serif;
 }
 
+/* Navigation Menu */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
 .nav-links {
   display: flex;
   gap: 45px;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .nav-links a {
@@ -30,20 +46,7 @@
   color: #f58200;
 }
 
-/* .contact-btn {
-  background-color: #ff8500;
-  color: white;
-  border: none;
-  padding: 13px 25px;
-  border-radius: 30px;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-.contact-btn:hover {
-  background-color: #e87500;
-} */
-
+/* Contact Button */
 
 .contact-btn {
   display: inline-flex;
@@ -68,7 +71,91 @@
 }
 
 .contact-btn:hover {
-  background-color: #ff8500;
+  background-color: #e87500;
   color: #ffffff !important;
   transform: translateY(-2px);
+}
+
+/* Hamburger Button */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #f58200;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .nav-menu {
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 18px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    background-color: white;
+
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 25px 0;
+
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+
+    box-sizing: border-box;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .contact-btn {
+    padding: 12px 28px;
+    font-size: 15px;
+  }
+
 }

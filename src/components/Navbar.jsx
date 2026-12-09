@@ -1,7 +1,14 @@
-import React from "react";
+import React, { useState } from "react";
 import "./Navbar.css";
 
 function Navbar() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
+
   return (
     <nav className="navbar">
 
@@ -9,18 +16,41 @@ function Navbar() {
         LUXORA
       </div>
 
-      <ul className="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About us</a></li>
-        <li><a href="#sell">Sell</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#service">Service</a></li>
-      </ul>
+      {/* Hamburger Button */}
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Toggle navigation menu"
+      >
+        {menuOpen ? "✕" : "☰"}
+      </button>
 
-      <a href="#contact" className="contact-btn">
+      {/* Navigation Menu */}
+      <div className={`nav-menu ${menuOpen ? "open" : ""}`}>
 
-        Contact Us
-      </a>
+        <ul className="nav-links">
+
+          <li><a href="#home" onClick={closeMenu}>Home</a></li>
+
+          <li><a href="#about" onClick={closeMenu}>About us</a></li>
+
+          <li><a href="#sell" onClick={closeMenu}>Sell</a></li>
+
+          <li><a href="#blog" onClick={closeMenu}>Blog</a></li>
+
+          <li><a href="#service" onClick={closeMenu}>Service</a></li>
+
+        </ul>
+
+        <a
+          href="#contact"
+          className="contact-btn"
+          onClick={closeMenu}
+        >
+          Contact Us
+        </a>
+
+      </div>
 
     </nav>
   );

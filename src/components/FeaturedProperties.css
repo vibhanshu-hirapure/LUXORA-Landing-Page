@@ -2,7 +2,7 @@
 
 .featured-section {
   padding: 100px 8%;
-  background: #ffffff;
+  background: #faf9f6;
 }
 
 .featured-heading {
@@ -40,7 +40,7 @@
 }
 
 .property-card {
-  background: #fff;
+  background: #faf9f6;
   border: 1px solid #e5d8c5;
   border-radius: 15px;
   overflow: hidden;
