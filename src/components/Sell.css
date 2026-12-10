@@ -9,7 +9,7 @@
 }
 
 .sell-heading span {
-  color: #f58200;
+  color: #b18b55;
   font-size: 18px;
   font-weight: 600;
 }
@@ -104,12 +104,12 @@
 
 .sell-form-container input:focus,
 .sell-form-container select:focus {
-  border-color: #f58200;
+  border-color: #b18b55;
 }
 
 .sell-form-container button {
   padding: 16px;
-  background: #ff8500;
+  background: #b18b55;
   color: white;
   border: none;
   border-radius: 8px;
@@ -119,7 +119,7 @@
 }
 
 .sell-form-container button:hover {
-  background: #e87500;
+  background: #b17725
 }
 
 /* Responsive */

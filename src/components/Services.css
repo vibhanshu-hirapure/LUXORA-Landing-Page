@@ -9,7 +9,7 @@
 }
 
 .services-heading span {
-  color: #f58200;
+  color: #b18b55;
   font-size: 18px;
   font-weight: 600;
 }
@@ -49,7 +49,7 @@
 .service-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  border-color: #f58200;
+  border-color: #b18b55;
   
 }
 
@@ -79,14 +79,14 @@
 }
 
 .service-card a {
-  color: #f58200;
+  color: #b18b55;
   text-decoration: none;
   font-size: 15px;
   font-weight: 600;
 }
 
 .service-card a:hover {
-  color: #f58200;
+  color: #b17725;
 }
 
 /* Responsive Design */

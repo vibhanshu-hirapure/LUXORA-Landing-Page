@@ -137,7 +137,7 @@
 .search-btn {
   width: 100%;
   padding: 14px;
-  background: #ff8500;
+  background: #b18b55;
   color: white;
   border: none;
   border-radius: 8px;
@@ -147,7 +147,7 @@
 }
 
 .search-btn:hover {
-  background: #e87500;
+  background: #b17725;
 }
 
 @media (max-width: 900px) {

@@ -47,7 +47,7 @@ function WhyChoose() {
         <span>WHY CHOOSE US</span>
 
         <h2>
-          Why Choose <strong>LUXORA?</strong>
+          Why Choose LUXORA?
         </h2>
 
         <p>

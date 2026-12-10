@@ -14,7 +14,7 @@
 
 .blog-heading span {
   /* color: #b18b55; */
-  color: #ff8500; 
+  color: #b18b55; 
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 3px;
@@ -41,7 +41,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
-  border-color: #f58200;
+  border-color: #b18b55;
 }
 
 /* Blog Card */
@@ -57,7 +57,7 @@
 
 .blog-card:hover {
   transform: translateY(-10px);
-  border-color: #f58200;
+  border-color: #b18b55;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
   
 }
@@ -92,7 +92,7 @@
   justify-content: space-between;
   gap: 10px;
   font-size: 11px;
-  color: #ff8500;
+  color: #b18b55;
   margin-bottom: 15px;
 }
 
@@ -113,7 +113,7 @@
 
 .blog-btn {
   display: inline-block;
-  color: #ff8500;
+  color: #b18b55;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -121,7 +121,7 @@
 }
 
 .blog-btn:hover {
-  color: #ff8500;
+  color: #b18b55;
 }
 
 /* Responsive Design */

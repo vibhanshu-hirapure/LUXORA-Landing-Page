@@ -1,7 +1,7 @@
 /* Main Footer */
 
 .footer-section {
-  background-color: #171b1a;
+  background-color: #83653d;
   color: #ffffff;
   padding: 75px 8% 25px;
 }
@@ -30,7 +30,7 @@
 /* Footer Paragraph */
 
 .footer-about p {
-  color: #b5b5b5;
+  color: white;
   font-size: 14px;
   line-height: 1.8;
   margin-bottom: 25px;
@@ -61,7 +61,7 @@
 .footer-contact h3 {
   font-size: 17px;
   margin-bottom: 25px;
-  color: #ffffff;
+  color: white;
   position: relative;
 }
 
@@ -88,7 +88,7 @@
 }
 
 .footer-links ul li a {
-  color: #b5b5b5;
+  color: #ffffff;
   text-decoration: none;
   font-size: 14px;
   transition: 0.3s;
@@ -102,7 +102,7 @@
 /* Contact */
 
 .footer-contact p {
-  color: #b5b5b5;
+  color: #ffffff;
   font-size: 14px;
   margin-bottom: 18px;
   line-height: 1.6;
@@ -137,7 +137,7 @@
 }
 
 .footer-bottom a:hover {
-  color: #ff8500;
+  color: #b17725;
 }
 
 /* Responsive Design */
@@ -179,15 +179,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #ff8500;
+  border: 1px solid #ffd497;
   border-radius: 50%;
-  color: #ff8500;
+  color: #ffcb82;
   font-size: 16px;
   transition: 0.3s ease;
 }
 
 .footer-socials a:hover {
-  background-color: #ff8500;
+  background-color: #b17725;
   color: white;
   transform: translateY(-4px);
 }
@@ -199,6 +199,6 @@
 }
 
 .footer-contact p svg {
-  color: #ff8500;
+  color: #ffc677;
   min-width: 16px;
 }
